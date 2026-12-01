@@ -166,7 +166,7 @@ Actualmente realizo automatizaciones con agentes de IA.
 ## 📧 Contacto
 
 - Email: [jlmn85@outlook.es](mailto:jlmn85@outlook.es)
-- **Visítame en:** [![LinkedIn](https://img.shields.io/badge/LinkedIn-Visitar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devopsel-tech)
+- **Visítame en:** [LinkedIn](https://www.linkedin.com/in/devopsel-tech)
 
 ---
 
