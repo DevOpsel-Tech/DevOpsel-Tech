@@ -118,7 +118,7 @@ Herramientas transversales de desarrollo y operación, separadas de la administr
 |-----------|-------------------------|-------------------|
 | 🔧 **Editores e IDE** | VS Code, Cursor | Android Studio |
 | 🔀 **Control de versiones** | Git, GitHub | — |
-| 📦 **Contenedores y orquestación** | Docker, Portainer | — |
+| 📦 **Contenedores y orquestación** | Docker | k3s y k8s (Kubernetes) |
 | ⚙️ **Automatización y despliegue** | — | Ansible |
 | 🛡️ **Ciberseguridad** | — | Kali Linux |
 
@@ -129,7 +129,6 @@ Herramientas transversales de desarrollo y operación, separadas de la administr
 <details>
 <summary><strong>&nbsp;&nbsp;&nbsp;<span>🛡️ DevSecOpsel · Seguridad de software y sistemas</span></strong></summary>
 
-**🔎 En exploración** · DevSecOps (seguridad en desarrollo y despliegues) y SecOps (protección y monitorización de sistemas).
 
 ### 🔎 En investigación
 
@@ -158,7 +157,7 @@ Actualmente investigo el funcionamiento de un FortiGate 60F y un FortiSwitch de 
 <details>
 <summary><strong>&nbsp;&nbsp;&nbsp;<span>🧠 IA · Agentes y automatización inteligente</span></strong></summary>
 
-Actualmente realizo automatizaciones con agentes de IA.
+Actualmente realizo automatizaciones con agentes de IA para atención al cliente en web, WhatsApp y otros canales.
 
 </details>
 
