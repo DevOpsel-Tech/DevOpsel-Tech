@@ -2,9 +2,10 @@ Hola, soy José Luis, aunque me conocen como selu 👋
 
 🎓 **Formación:** Desarrollo de Aplicaciones Web (DAW) y Administración de Sistemas Informáticos en Red (ASIR, en curso).
 
-- **Backend** · Java, Spring Boot, Spring Security y Spring Data JPA (Hibernate).
-- **Frontend y bases de datos** · Next.js, SQL y PostgreSQL (pgAdmin 4).
-- **API e infraestructura** · Documentación de API REST con Scalar, despliegues con Docker y Kubernetes.
+- **Centrado en:**  
+  **Backend** · Java, Spring Boot, Spring Security y Spring Data JPA (Hibernate).  
+  **Frontend y bases de datos** · Next.js, SQL y PostgreSQL (pgAdmin 4).  
+  **API e infraestructura** · Documentación de API REST con Scalar, despliegues con Docker y Kubernetes.
 
 - **Prácticas de desarrollo web (DAW) realizadas con:** · React, TypeScript, Node.js, Prisma (ORM), PostgreSQL y Swagger.
 
