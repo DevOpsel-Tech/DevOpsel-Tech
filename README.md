@@ -7,9 +7,7 @@ Hola, soy José Luis, aunque me conocen como selu 👋
 
 ## 📖 Sobre mí
 
-Soy desarrollador de aplicaciones web, titulado en DAW y estudiante de ASIR. He trabajado en proyectos Full Stack con TypeScript, React, Node.js, Express y PostgreSQL, incluyendo APIs REST, autenticación y funcionalidades en tiempo real.
-
-Busco incorporarme a un equipo de desarrollo Full Stack, backend o DevOps para aportar lo aprendido y seguir creciendo. Actualmente centro mi formación en Java, Spring Boot, Spring Security, React, Next.js y SQL, junto con Docker y Kubernetes para despliegues. También me interesan la ciberseguridad y la IA como áreas de aprendizaje futuro.
+Busco incorporarme a un equipo de desarrollo Full Stack, backend o DevOps para aportar lo aprendido y seguir creciendo. Centro mi formación en Java, Spring Boot, Spring Security, Next.js y SQL, así como en Docker y Kubernetes para despliegues. Me interesa la ciberseguridad aplicada a la protección de sistemas. Actualmente investigo y creo automatizaciones con agentes de IA.
 
 <p>
   <a href="https://github.com/DevOpsel-Technology"><img src="https://github.com/DevOpsel-Technology.png?size=80" width="36" height="36" alt="Logotipo de DevOpsel Technology"></a>
