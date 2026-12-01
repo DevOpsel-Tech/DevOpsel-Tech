@@ -166,7 +166,7 @@ Actualmente realizo automatizaciones con agentes de IA.
 ## 📧 Contacto
 
 - Email: [jlmn85@outlook.es](mailto:jlmn85@outlook.es)
-- LinkedIn: [José Luis Molano Navarro](https://www.linkedin.com/in/josé-luis-molano-navarro-580960283)
+- **Visítame en:** [![LinkedIn](https://img.shields.io/badge/LinkedIn-Visitar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devopsel-tech)
 
 ---
 
