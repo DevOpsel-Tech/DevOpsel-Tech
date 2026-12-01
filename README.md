@@ -157,9 +157,7 @@ Actualmente investigo el funcionamiento de un FortiGate 60F y un FortiSwitch de 
 <details>
 <summary><strong>&nbsp;&nbsp;&nbsp;<span>🧠 IA · Agentes y automatización inteligente</span></strong></summary>
 
-**📚 Cursando en ASIR como asignatura optativa**
-
-Formación en inteligencia artificial y automatización, con interés en agentes de IA e integraciones de servicios.
+Actualmente realizo automatizaciones con agentes de IA.
 
 </details>
 
