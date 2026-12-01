@@ -2,12 +2,15 @@ Hola, soy José Luis, aunque me conocen como selu 👋
 
 🎓 **Formación:** Desarrollo de Aplicaciones Web (DAW) y Administración de Sistemas Informáticos en Red (ASIR, en curso).
 
-- **Tecnologías en las que me centro** — Java, Spring Boot y Spring Security para el backend, y Next.js para el frontend. Trabajo con SQL y PostgreSQL, uso pgAdmin 4 para administrar la base de datos y Scalar para documentar las API REST.
-- **Prácticas de desarrollo web (DAW)** — Realizadas con React, TypeScript y Node.js. Utilicé Prisma como ORM y PostgreSQL como base de datos. Documenté las API REST con Swagger.
+- **Backend** · Java, Spring Boot, Spring Security y Spring Data JPA (Hibernate).
+- **Frontend y bases de datos** · Next.js, SQL y PostgreSQL (pgAdmin 4).
+- **API e infraestructura** · Documentación de API REST con Scalar, despliegues con Docker y Kubernetes.
+
+- **Prácticas de desarrollo web (DAW)** · React, TypeScript, Node.js, Prisma (ORM), PostgreSQL y Swagger.
 
 ## 📖 Sobre mí
 
-Busco incorporarme a un equipo de desarrollo Full Stack, backend o DevOps para aportar lo aprendido y seguir creciendo. Centro mi formación en Java, Spring Boot, Spring Security, Next.js y SQL, así como en Docker y Kubernetes para despliegues. Me interesa la ciberseguridad aplicada a la protección de sistemas. Actualmente investigo y creo automatizaciones con agentes de IA.
+Busco un puesto de desarrollo backend, Full Stack o DevOps. Me interesa la ciberseguridad aplicada a la protección de sistemas. Actualmente investigo y creo automatizaciones con agentes de IA.
 
 <p>
   <a href="https://github.com/DevOpsel-Technology"><img src="https://github.com/DevOpsel-Technology.png?size=80" width="36" height="36" alt="Logotipo de DevOpsel Technology"></a>
