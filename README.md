@@ -13,10 +13,6 @@ Hola, soy José Luis, aunque me conocen como selu 👋
 
 Busco un puesto de desarrollo Frontend, backend, Full Stack o DevOps. Me interesa la ciberseguridad aplicada a la protección de sistemas. Actualmente investigo y creo automatizaciones con agentes de IA.
 
-<p>
-  <a href="https://github.com/DevOpsel-Technology"><img src="https://github.com/DevOpsel-Technology.png?size=80" width="36" height="36" alt="Logotipo de DevOpsel Technology"></a>
-  <a href="https://github.com/DevOpsel-Technology"><strong>DevOpsel Technology</strong></a> · Desarrollo, infraestructura y automatización.
-</p>
 
 ## 🌐 Entornos y Webs en Desarrollo
 
