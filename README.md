@@ -83,7 +83,7 @@ Administración de sistemas, servidores, virtualización, mantenimiento y copias
 | 🌐 **Servidores y gestión remota** | Dell PowerEdge T140/T340/T440/T640, iDRAC 9 · Servidores propios |
 | 💾 **Virtualización y copias** | Proxmox: VE, Backups y Manager · 🔎 Investigando: AtlasPVE |
 | 🗄️ **Almacenamiento NAS** | QNAP TS-673A |
-| 🗄️ **Administración de BBDD** | **Gestión de BBDD** · pgAdmin 4 y MySQL Workbench<br>**BBDD** · PostgreSQL y MySQL |
+| 🗄️ **Administración de BBDD** | **Herramientas de gestión de BBDD** · pgAdmin 4 y MySQL Workbench<br>**BBDD** · PostgreSQL y MySQL |
 
 ### 🏅 AWS Academy · Insignias y certificados
 
