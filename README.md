@@ -132,13 +132,7 @@ Herramientas transversales de desarrollo y operación, separadas de la administr
 
 ### 🔎 En investigación
 
-Actualmente dispongo de un FortiGate 60F y un FortiSwitch.
-
-| Área | Tecnologías y líneas de trabajo |
-|------|--------------------------------|
-| 🛡️ Seguridad defensiva | Seguridad de redes, Fortinet y hardening de servidores |
-| 🔍 Seguridad ofensiva | Fundamentos y prácticas iniciales |
-| 📊 SOC y monitorización | Monitorización de seguridad, en exploración |
+Actualmente investigo el funcionamiento de un FortiGate 60F y un FortiSwitch de Fortinet. Ambos equipos son propios.
 
 ### 🏅 Certificado de hacking
 
