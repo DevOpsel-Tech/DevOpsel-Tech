@@ -1,13 +1,9 @@
 Hola, soy José Luis, aunque me conocen como selu 👋
 
-**Desarrollador Full Stack y en formación en DevOps**
+🎓 **Formación:** Desarrollo de Aplicaciones Web (DAW) y Administración de Sistemas Informáticos en Red (ASIR, en curso).
 
 - **Prácticas de desarrollo web (DAW)** — React, TypeScript y Node.js. Documentación de APIs REST con Swagger.
 - **Especializándome en** Java, Spring Boot, Next.js y SQL.
-
-🎓 **Formación:** Desarrollo de Aplicaciones Web (DAW) y Administración de Sistemas Informáticos en Red (ASIR, en curso).
-
-
 
 ## 📖 Sobre mí
 
