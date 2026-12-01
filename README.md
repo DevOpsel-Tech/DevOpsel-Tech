@@ -130,7 +130,9 @@ Herramientas transversales de desarrollo y operación, separadas de la administr
 
 **🔎 En exploración** · DevSecOps (seguridad en desarrollo y despliegues) y SecOps (protección y monitorización de sistemas).
 
-### 🔎 Áreas de interés
+### 🔎 En investigación
+
+Actualmente dispongo de un FortiGate 60F y un FortiSwitch.
 
 | Área | Tecnologías y líneas de trabajo |
 |------|--------------------------------|
