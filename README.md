@@ -80,10 +80,10 @@ Administración de sistemas, servidores, virtualización, mantenimiento y copias
 | Área | Sistemas y tecnologías |
 |------|------------------------|
 | 🖥️ **Sistemas operativos** | Ubuntu Server 22.04 LTS, Windows Server 2022/2025 |
-| 🌐 **Servidores y gestión remota** | Dell PowerEdge T140/T340/T440/T640, iDRAC 9 |
+| 🌐 **Servidores y gestión remota** | Dell PowerEdge T140/T340/T440/T640, iDRAC 9 · Servidores propios |
 | 💾 **Virtualización y copias** | Proxmox VE, Proxmox Backup Server, Proxmox Datacenter Manager (PDM) · 🔎 Investigando: AtlasPVE |
-| 🗄️ **Almacenamiento NAS** | QNAP TS-673A, TrueNAS |
-| 🗄️ **Administración de bases de datos** | MySQL, PostgreSQL, phpMyAdmin, pgAdmin 4, MySQL Workbench |
+| 🗄️ **Almacenamiento NAS** | QNAP TS-673A |
+| 🗄️ **Administración de bases de datos** | **Herramientas de gestión de SGBD** · pgAdmin 4 y MySQL Workbench<br>**BBDD** · PostgreSQL y MySQL |
 
 ### 🏅 AWS Academy · Insignias y certificados
 
