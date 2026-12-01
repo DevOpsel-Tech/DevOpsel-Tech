@@ -115,11 +115,11 @@ Herramientas transversales de desarrollo y operación, separadas de la administr
 
 | Categoría | Herramientas utilizadas | 🔎 En exploración |
 |-----------|-------------------------|-------------------|
-| 🔧 **Editores e IDE** | VS Code, Cursor, Eclipse | IntelliJ IDEA, Android Studio |
-| 🔀 **Control de versiones** | Git, GitHub, Gitea | — |
-| 📦 **Contenedores y orquestación** | Docker, Portainer, K3s | Kubernetes (K8s) |
-| ⚙️ **Automatización y despliegue** | Ansible | Semaphore, Argo CD |
-| 🛡️ **Herramientas de seguridad** | — | Kali Linux, Burp Suite |
+| 🔧 **Editores e IDE** | VS Code, Cursor | Android Studio |
+| 🔀 **Control de versiones** | Git, GitHub | — |
+| 📦 **Contenedores y orquestación** | Docker, Portainer | — |
+| ⚙️ **Automatización y despliegue** | — | Ansible |
+| 🛡️ **Ciberseguridad** | — | Kali Linux |
 
 </details>
 
