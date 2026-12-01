@@ -2,8 +2,8 @@ Hola, soy José Luis, aunque me conocen como selu 👋
 
 🎓 **Formación:** Desarrollo de Aplicaciones Web (DAW) y Administración de Sistemas Informáticos en Red (ASIR, en curso).
 
-- **Prácticas de desarrollo web (DAW)** — React, TypeScript y Node.js. Documentación de APIs REST con Swagger.
-- **Especializándome en** Java, Spring Boot, Next.js y SQL.
+- **Tecnologías en las que me centro** — Java, Spring Boot y Spring Security para el backend, y Next.js para el frontend. Trabajo con SQL y PostgreSQL, uso pgAdmin 4 para administrar la base de datos y Scalar para documentar las API REST.
+- **Prácticas de desarrollo web (DAW)** — Realizadas con React, TypeScript y Node.js. Utilicé Prisma como ORM y PostgreSQL como base de datos. Documenté las API REST con Swagger.
 
 ## 📖 Sobre mí
 
