@@ -52,11 +52,7 @@ Proyectos de aplicaciones web y de escritorio.
 
 Proyectos de despliegue, sistemas y administración de infraestructura.
 
-| 🛠️ Tecnologías | 📁 Proyecto y descripción | 📥 Descargar / 🌐 Ver |
-|----------------|---------------------------|-------------------------|
-| ⚙️ **Automatización:** Ansible<br>📦 **Orquestación:** Kubernetes, K3s | **DevOpsel-Ansible-k3s**<br>└─ 📝 Infraestructura DevOps con Kubernetes | Próximamente |
-| ⚙️ **Automatización:** Ansible<br>☸️ **Orquestación:** Kubernetes (K8s) | **DevOpsel-Ansible-k8s**<br>└─ 📝 Automatización de Kubernetes con Ansible | Próximamente |
-| ⚙️ **Automatización:** Ansible<br>🐳 **Contenedores:** Docker | **DevOpsel-Ansible-Docker**<br>└─ 📝 Automatización de Docker con Ansible | Próximamente |
+Mis proyectos de automatización con Ansible para K3s, Kubernetes y Docker están en repositorios privados. Si te interesa ver ejemplos, puedes [solicitar una muestra por correo](mailto:jlmn85@outlook.es).
 
 ### 🏅 AWS Academy · Insignias y certificados
 
