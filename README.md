@@ -6,11 +6,11 @@ Hola, soy José Luis, aunque me conocen como selu 👋
 - **Frontend y bases de datos** · Next.js, SQL y PostgreSQL (pgAdmin 4).
 - **API e infraestructura** · Documentación de API REST con Scalar, despliegues con Docker y Kubernetes.
 
-- **Prácticas de desarrollo web (DAW)** · React, TypeScript, Node.js, Prisma (ORM), PostgreSQL y Swagger.
+- **Prácticas de desarrollo web (DAW) realizadas con:** · React, TypeScript, Node.js, Prisma (ORM), PostgreSQL y Swagger.
 
 ## 📖 Sobre mí
 
-Busco un puesto de desarrollo backend, Full Stack o DevOps. Me interesa la ciberseguridad aplicada a la protección de sistemas. Actualmente investigo y creo automatizaciones con agentes de IA.
+Busco un puesto de desarrollo Frontend, backend, Full Stack o DevOps. Me interesa la ciberseguridad aplicada a la protección de sistemas. Actualmente investigo y creo automatizaciones con agentes de IA.
 
 <p>
   <a href="https://github.com/DevOpsel-Technology"><img src="https://github.com/DevOpsel-Technology.png?size=80" width="36" height="36" alt="Logotipo de DevOpsel Technology"></a>
