@@ -1,4 +1,18 @@
-Hola, soy José Luis, aunque me conocen como selu 👋
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0b1730&amp;height=160&amp;section=header&amp;text=DEVOPSEL%20TECH&amp;fontSize=42&amp;fontColor=22d3ee" alt="DevOpsel Tech: desarrollo, sistemas y cloud" />
+
+# Hola, soy José Luis · Selu 👋
+
+**Desarrollo web · Sistemas · Automatización**
+
+<img src="https://img.shields.io/badge/DESARROLLO-0b1730?style=for-the-badge&amp;labelColor=0b1730&amp;color=0b1730" alt="Desarrollo" />
+<img src="https://img.shields.io/badge/SISTEMAS-0b1730?style=for-the-badge&amp;labelColor=0b1730&amp;color=0b1730" alt="Sistemas" />
+<img src="https://img.shields.io/badge/CLOUD-0891b2?style=for-the-badge" alt="Cloud" />
+
+</div>
+
+---
 
 🎓 **Formación:** Desarrollo de Aplicaciones Web (DAW) y Administración de Sistemas Informáticos en Red (ASIR, en curso).
 
@@ -22,6 +36,19 @@ Busco un puesto de desarrollo Frontend, backend, Full Stack o DevOps. Me interes
 ---
 
 ## 🧭 Mis áreas
+
+<table>
+<tr>
+<td width="33%" valign="top"><strong>💻 Desarrollo Full Stack</strong><br><br>Aplicaciones web y de escritorio.</td>
+<td width="33%" valign="top"><strong>🔄 DevOps y despliegue</strong><br><br>Automatización e infraestructura.</td>
+<td width="33%" valign="top"><strong>🏗️ Sistemas</strong><br><br>Servidores, virtualización y copias.</td>
+</tr>
+<tr>
+<td valign="top"><strong>🧰 Herramientas</strong><br><br>Entorno de desarrollo y operación.</td>
+<td valign="top"><strong>🛡️ Seguridad</strong><br><br>Software, redes y sistemas.</td>
+<td valign="top"><strong>🧠 Inteligencia artificial</strong><br><br>Agentes y automatización inteligente.</td>
+</tr>
+</table>
 
 👇 **Explora mis áreas: pulsa sobre cada sección para descubrir su contenido.**
 
