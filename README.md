@@ -31,7 +31,7 @@ Busco un puesto de desarrollo Frontend, backend, Full Stack o DevOps. Me interes
 ## 🌐 Entornos y Webs en Desarrollo
 
 > **🕒 Horario de disponibilidad (Self-Hosted):**  
-> Las versiones de demostración y los proyectos en desarrollo, alojados en infraestructura propia, están disponibles diariamente de **09:00 a 16:00 (Europe/Madrid)** por motivos de eficiencia energética.
+> Las versiones de demostración y los proyectos en desarrollo, alojados en infraestructura propia, están disponibles diariamente de **08:00 a 20:00 (Europe/Madrid)** por motivos de eficiencia energética.
 
 ---
 
@@ -62,7 +62,7 @@ Proyectos de aplicaciones web y de escritorio.
 <table>
 <thead><tr><th width="33%">🛠️ Tecnologías</th><th width="33%">📁 Proyecto y descripción</th><th width="33%">📥 Descargar / 🌐 Ver</th></tr></thead>
 <tbody>
-<tr><td>🖥️ <strong>Front:</strong> React, TypeScript, Vite<br>⚙️ <strong>Back:</strong> Node.js, Express, TypeScript<br>🗄️ <strong>SGBD:</strong> PostgreSQL<br>🔧 <strong>ORM:</strong> Prisma</td><td><strong>Devsel-Trivia</strong><br>└─ 📝 Juego de preguntas con partidas individuales y multijugador en tiempo real</td><td><a href="https://trivia.devopsel.com">Ver aplicación</a><br><small>🕒 Disponible de 09:00 a 16:00</small></td></tr>
+<tr><td>🖥️ <strong>Front:</strong> React, TypeScript, Vite<br>⚙️ <strong>Back:</strong> Node.js, Express, TypeScript<br>🗄️ <strong>SGBD:</strong> PostgreSQL<br>🔧 <strong>ORM:</strong> Prisma</td><td><strong>Devsel-Trivia</strong><br>└─ 📝 Juego de preguntas con partidas individuales y multijugador en tiempo real</td><td><a href="https://trivia.devopsel.com">Ver aplicación</a><br><small>🕒 Disponible de 08:00 a 20:00</small></td></tr>
 <tr><td>🖥️ <strong>Front:</strong> Vite, PDF.js<br>⚙️ <strong>Back:</strong> Tauri 2, Rust<br>🗄️ <strong>SGBD:</strong> SQLite</td><td><strong>Devsel-Traductor</strong><br>└─ 📝 Lector y traductor de PDF con IA. Requiere una clave de API y PDF con texto seleccionable; no incluye OCR.</td><td><a href="https://github.com/DevOpsel-Tech/Devsel-Traductor/raw/refs/heads/main/downloads/TraductorPDF-Windows-x64-setup.exe">Windows&#160;x64:&#160;instalador&#160;(.exe)</a><br><a href="https://github.com/DevOpsel-Tech/Devsel-Traductor/raw/refs/heads/main/downloads/TraductorPDF-Windows-x64-portable.zip">Windows&#160;x64:&#160;portátil&#160;(.zip)</a><br><small>Windows sin firma digital</small><br><a href="https://github.com/DevOpsel-Tech/Devsel-Traductor/releases/download/android-prueba-b40cef6/TraductorPDF-Android-ARM64-prueba.apk">Android&#160;ARM64:&#160;instalador&#160;(.apk)</a><br><small>Android con firma de depuración</small></td></tr>
 </tbody>
 </table>
