@@ -37,19 +37,6 @@ Busco un puesto de desarrollo Frontend, backend, Full Stack o DevOps. Me interes
 
 ## 🧭 Mis áreas
 
-<table>
-<tr>
-<td width="33%" valign="top"><strong>💻 Desarrollo Full Stack</strong><br><br>Aplicaciones web y de escritorio.</td>
-<td width="33%" valign="top"><strong>🔄 DevOps y despliegue</strong><br><br>Automatización e infraestructura.</td>
-<td width="33%" valign="top"><strong>🏗️ Sistemas</strong><br><br>Servidores, virtualización y copias.</td>
-</tr>
-<tr>
-<td valign="top"><strong>🧰 Herramientas</strong><br><br>Entorno de desarrollo y operación.</td>
-<td valign="top"><strong>🛡️ Seguridad</strong><br><br>Software, redes y sistemas.</td>
-<td valign="top"><strong>🧠 Inteligencia artificial</strong><br><br>Agentes y automatización inteligente.</td>
-</tr>
-</table>
-
 👇 **Explora mis áreas: pulsa sobre cada sección para descubrir su contenido.**
 
 ---
