@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0B162D&amp;height=160&amp;section=header&amp;text=DEVOPSEL%20TECH&amp;fontSize=42&amp;fontColor=B08D57" alt="DevOpsel Tech: desarrollo, sistemas y cloud" />
+<p align="center">
+  <img src="images/WhatsApp%20Image%202026-12-06%20at%2020.31.01.jpeg" width="32%" alt="DevOpsel" />
+  <img src="images/WhatsApp%20Image%202026-12-06%20at%2020.32.54.jpeg" width="32%" alt="Selu" />
+  <img src="images/Cloudsel%20Neon%20Cloud%20Emblem.png" width="32%" alt="Cloudsel" />
+</p>
 
 **Desarrollo web · Sistemas · Automatización**
 
