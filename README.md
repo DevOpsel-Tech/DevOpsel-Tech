@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0b1730&amp;height=160&amp;section=header&amp;text=DEVOPSEL%20TECH&amp;fontSize=42&amp;fontColor=22d3ee" alt="DevOpsel Tech: desarrollo, sistemas y cloud" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0B162D&amp;height=160&amp;section=header&amp;text=DEVOPSEL%20TECH&amp;fontSize=42&amp;fontColor=B08D57" alt="DevOpsel Tech: desarrollo, sistemas y cloud" />
 
 # Hola, soy José Luis · Selu 👋
 
 **Desarrollo web · Sistemas · Automatización**
 
-<img src="https://img.shields.io/badge/DESARROLLO-0b1730?style=for-the-badge&amp;labelColor=0b1730&amp;color=0b1730" alt="Desarrollo" />
-<img src="https://img.shields.io/badge/SISTEMAS-0b1730?style=for-the-badge&amp;labelColor=0b1730&amp;color=0b1730" alt="Sistemas" />
-<img src="https://img.shields.io/badge/CLOUD-0891b2?style=for-the-badge" alt="Cloud" />
+<img src="https://img.shields.io/badge/DESARROLLO-0B162D?style=for-the-badge&amp;labelColor=0B162D&amp;color=0B162D" alt="Desarrollo" />
+<img src="https://img.shields.io/badge/SISTEMAS-0B162D?style=for-the-badge&amp;labelColor=0B162D&amp;color=0B162D" alt="Sistemas" />
+<img src="https://img.shields.io/badge/CLOUD-967044?style=for-the-badge" alt="Cloud" />
 
 </div>
 
