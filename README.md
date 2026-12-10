@@ -6,7 +6,7 @@
   <img src="images/Cloudsel%20Neon%20Cloud%20Emblem.png" width="32%" alt="Cloudsel" />
 </p>
 
-**Desarrollo web · Sistemas · Automatización**
+<img src="images/profile-specialties.svg" width="100%" alt="Software Engineering · IT Infrastructure · DevOps · Cloud · Security" />
 
 
 </div>
