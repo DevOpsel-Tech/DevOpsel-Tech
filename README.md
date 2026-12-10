@@ -6,9 +6,6 @@
 
 **Desarrollo web · Sistemas · Automatización**
 
-<img src="https://img.shields.io/badge/DESARROLLO-0B162D?style=for-the-badge&amp;labelColor=0B162D&amp;color=0B162D" alt="Desarrollo" />
-<img src="https://img.shields.io/badge/SISTEMAS-0B162D?style=for-the-badge&amp;labelColor=0B162D&amp;color=0B162D" alt="Sistemas" />
-<img src="https://img.shields.io/badge/CLOUD-967044?style=for-the-badge" alt="Cloud" />
 
 </div>
 
