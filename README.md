@@ -15,12 +15,25 @@
 
 🎓 **Formación:** Desarrollo de Aplicaciones Web (DAW) y Administración de Sistemas Informáticos en Red (ASIR, en curso).
 
-- **Centrado en:**  
-  **Backend** · Java, Spring Boot, Spring Security y Spring Data JPA (Hibernate).  
-  **Frontend y bases de datos** · Next.js, SQL y PostgreSQL (pgAdmin 4).  
-  **API e infraestructura** · Documentación de API REST con Scalar, despliegues con Docker y Kubernetes.
+### 🛠️ Stack prioritario en desarrollo
 
-- **Prácticas de desarrollo web (DAW) realizadas con:** · React, TypeScript, Node.js, Prisma (ORM), PostgreSQL y Swagger.
+- **Backend:** Java · Spring Boot · Spring Web · Spring Security · Spring Data JPA · Hibernate · Maven.
+- **Frontend:** React · Next.js · HTML · CSS · Tailwind CSS.
+- **SGBD:** PostgreSQL · PL/pgSQL (pgAdmin 4) · MySQL · SQL (MySQL Workbench).
+- **API:** REST · OpenAPI · Scalar.
+- **Despliegue y herramientas:** Docker · Kubernetes · CI/CD · Git · GitHub.
+
+<details>
+<summary><strong>📁 Tecnologías utilizadas en las prácticas de DAW</strong></summary>
+
+- **Frontend:** React y JavaScript.
+- **Backend:** Node.js y TypeScript, con middleware.
+- **Base de datos y ORM:** PostgreSQL y Prisma.
+- **API y documentación:** OpenAPI y Swagger.
+- **Seguridad:** JWT y CORS.
+- **Comunicación en tiempo real:** Socket.IO.
+
+</details>
 
 ## 📖 Sobre mí
 
