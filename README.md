@@ -175,7 +175,7 @@ Actualmente investigo el funcionamiento de un FortiGate 60F y un FortiSwitch de 
 <details>
 <summary><strong>&nbsp;&nbsp;&nbsp;<span>🧠 IA · Agentes y automatización inteligente</span></strong></summary>
 
-Actualmente realizo automatizaciones con agentes de IA para atención al cliente en web, WhatsApp y otros canales.
+Actualmente trabajamos con UiPath, n8n y agentes de IA para crear automatizaciones de atención al cliente en la web, WhatsApp y otros canales.
 
 </details>
 
