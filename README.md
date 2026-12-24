@@ -19,7 +19,7 @@
 
 - **Backend:** Java · Spring Boot · Spring Web · Spring Security · Spring Data JPA · Hibernate · Maven.
 - **Frontend:** React · Next.js · HTML · CSS · Tailwind CSS.
-- **SGBD:** PostgreSQL · PL/pgSQL (pgAdmin 4) · MySQL · SQL (MySQL Workbench).
+- **SGBD:** PostgreSQL · PL/pgSQL (pgAdmin 4) · MariaDB · SQL (DBeaver).
 - **API:** REST · OpenAPI · Scalar.
 - **Despliegue y herramientas:** Docker · Kubernetes · CI/CD · Git · GitHub.
 
