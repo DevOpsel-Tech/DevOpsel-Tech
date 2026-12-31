@@ -15,6 +15,8 @@
 
 🎓 **Formación:** Desarrollo de Aplicaciones Web (DAW) y Administración de Sistemas Informáticos en Red (ASIR, en curso).
 
+💼 **Actualmente en búsqueda activa de empleo como Full Stack y/o DevOps, con el stack que utilizo en mis proyectos y abierto a adaptarme a otros lenguajes y tecnologías.**
+
 ### 🛠️ Stack prioritario en desarrollo
 
 - **Backend:** Java · Spring Boot · Spring Web · Spring Security · Spring Data JPA · Hibernate · Maven.
@@ -37,7 +39,7 @@
 
 ## 📖 Sobre mí
 
-Busco un puesto de desarrollo Frontend, backend, Full Stack o DevOps. Me interesa la ciberseguridad aplicada a la protección de sistemas. Actualmente investigo y creo automatizaciones con agentes de IA.
+Me interesa la ciberseguridad aplicada a la protección de sistemas. Actualmente investigo y creo automatizaciones con agentes de IA.
 
 
 ## 🌐 Entornos y Webs en Desarrollo
