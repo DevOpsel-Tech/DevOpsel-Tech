@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://devopsel-tech.github.io/DevOpsel-Tech/">
-    <img src="images/readme/hero.svg" width="100%" alt="José Luis — Full Stack × DevOps. Construyo productos web y automatizo la infraestructura que los mantiene en pie. Disponible para trabajar." />
+    <img src="images/readme/hero.svg?v=2" width="100%" alt="José Luis — Full Stack × DevOps. Construyo productos web y automatizo la infraestructura que los mantiene en pie. Disponible para trabajar." />
   </a>
 </div>
 
@@ -21,7 +21,7 @@
 ## Proyectos destacados
 
 <a href="https://trivia.devopsel.com/">
-  <img src="images/readme/projects/trivia.png" width="100%" alt="Pantalla de inicio de Devsel-Trivia: juego de preguntas en tiempo real" />
+  <img src="images/readme/projects/trivia.png?v=2" width="100%" alt="Portada de Trivia: partida en tiempo real, multijugador, con vista previa de una pregunta" />
 </a>
 
 ### Devsel-Trivia · `EN PRODUCCIÓN`

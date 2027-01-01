@@ -203,16 +203,16 @@
           <text x="838" y="95" fill="#A5F3FC">WEB</text>
         </g>
         <g>
-          <rect x="1078" y="77" width="76" height="26" rx="13" fill="#050816" fill-opacity="0.82" stroke="#60A5FA" stroke-opacity="0.42"/>
-          <text x="1116" y="95" fill="#BFDBFE">CLOUD</text>
+          <rect x="1068" y="77" width="96" height="26" rx="13" fill="#050816" fill-opacity="0.82" stroke="#60A5FA" stroke-opacity="0.42"/>
+          <text x="1116" y="95" fill="#BFDBFE">DEVOPS</text>
         </g>
         <g>
           <rect x="1091" y="317" width="58" height="26" rx="13" fill="#050816" fill-opacity="0.82" stroke="#A78BFA" stroke-opacity="0.46"/>
           <text x="1120" y="335" fill="#DDD6FE">IA</text>
         </g>
         <g>
-          <rect x="806" y="317" width="64" height="26" rx="13" fill="#050816" fill-opacity="0.82" stroke="#F4D88A" stroke-opacity="0.42"/>
-          <text x="838" y="335" fill="#F4D88A">SEC</text>
+          <rect x="804" y="317" width="68" height="26" rx="13" fill="#050816" fill-opacity="0.82" stroke="#F4D88A" stroke-opacity="0.42"/>
+          <text x="838" y="335" fill="#F4D88A">APPS</text>
         </g>
       </g>
 
