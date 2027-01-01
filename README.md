@@ -36,7 +36,7 @@ Juego de preguntas individual y multijugador en tiempo real. Entra, crea una sal
 
 <p align="center">
   <a href="https://trivia.devopsel.com/">
-    <img src="images/readme/projects/trivia-cover.png" width="90%" alt="Portada de Trivia: partida en tiempo real, multijugador, con vista previa de una pregunta" />
+    <img src="images/readme/projects/trivia-cover-rounded.png" width="90%" alt="Portada de Trivia: partida en tiempo real, multijugador, con vista previa de una pregunta" />
   </a>
 </p>
 
