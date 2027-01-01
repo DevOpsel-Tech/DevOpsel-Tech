@@ -9,9 +9,6 @@
   <a href="https://www.linkedin.com/in/devopsel-tech"><img src="https://img.shields.io/badge/LINKEDIN-0A1A33?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:jlmn85@outlook.es"><img src="https://img.shields.io/badge/EMAIL-0A1A33?style=for-the-badge&logo=minutemailer&logoColor=E6C37A" alt="Email"></a>
   <a href="https://github.com/DevOpsel-Technology"><img src="https://img.shields.io/badge/ORGANIZACI%C3%93N-0A1A33?style=for-the-badge&logo=github&logoColor=E6C37A" alt="Organización"></a>
-  <a href="https://instagram.com/DevOpsel_Technology"><img src="https://img.shields.io/badge/INSTAGRAM-0A1A33?style=for-the-badge&logo=instagram&logoColor=E6C37A" alt="Instagram"></a>
-  <a href="https://facebook.com/DevOpsel-Technology"><img src="https://img.shields.io/badge/FACEBOOK-0A1A33?style=for-the-badge&logo=facebook&logoColor=E6C37A" alt="Facebook"></a>
-  <a href="https://www.youtube.com/@DevOpsel-Technology"><img src="https://img.shields.io/badge/YOUTUBE-0A1A33?style=for-the-badge&logo=youtube&logoColor=E6C37A" alt="YouTube"></a>
 </p>
 
 <p align="center">
