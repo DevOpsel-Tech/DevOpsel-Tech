@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="images/readme/stack-v8.svg" width="100%" alt="Full Stack junior. Principal: Java · Spring Boot, TypeScript · Next.js · React, SQL · PostgreSQL. DevOps: Docker, Linux, CI/CD, GitHub Actions, AWS (formación). También: PHP · Laravel · C# · .NET · MariaDB · MongoDB · DBeaver · n8n · UiPath">
+  <img src="images/readme/stack-v9.svg" width="100%" alt="Full Stack junior. Principal: Java · Spring Boot, TypeScript · Next.js · React, SQL · PostgreSQL. DevOps: Docker, Linux, CI/CD, GitHub Actions, AWS (formación). También tengo bases en: PHP · Laravel · C# · .NET · MariaDB · MongoDB · DBeaver · n8n · UiPath">
 </p>
 
 <p align="center">
