@@ -22,11 +22,11 @@ Me interesa la ciberseguridad aplicada y aprendo construyendo. Lo que verás aqu
 
 ## Proyectos destacados
 
-<a href="https://trivia.devopsel.com/">
-  <img src="images/readme/projects/trivia-cover.png" width="100%" alt="Portada de Trivia: partida en tiempo real, multijugador, con vista previa de una pregunta" />
-</a>
+> Los proyectos self-hosted están disponibles de **08:00 a 20:00 (Europe/Madrid)** por eficiencia energética.
 
-### Devsel-Trivia · `EN PRODUCCIÓN`
+---
+
+### 01 · Devsel-Trivia · `EN PRODUCCIÓN`
 
 Juego de preguntas individual y multijugador en tiempo real. Entra, crea una sala y reta a quien más sepa.
 
@@ -34,11 +34,15 @@ Juego de preguntas individual y multijugador en tiempo real. Entra, crea una sal
 
 [**Probar demo →**](https://trivia.devopsel.com/) · [Ver código](https://github.com/DevOpsel-Tech/Devsel-Trivia)
 
-<a href="https://www.devopsel.com/">
-  <img src="images/readme/projects/devopsel.png" width="100%" alt="Web de DevOpsel: automatización, inteligencia artificial y desarrollo web para empresas" />
-</a>
+<p align="center">
+  <a href="https://trivia.devopsel.com/">
+    <img src="images/readme/projects/trivia-cover.png" width="90%" alt="Portada de Trivia: partida en tiempo real, multijugador, con vista previa de una pregunta" />
+  </a>
+</p>
 
-### DevOpsel · `EN PRODUCCIÓN`
+---
+
+### 02 · DevOpsel · `EN PRODUCCIÓN`
 
 Web de servicios tecnológicos: automatización e IA para empresas, desarrollo web y software a medida. Los paneles de cliente y administración están en construcción.
 
@@ -46,11 +50,15 @@ Web de servicios tecnológicos: automatización e IA para empresas, desarrollo w
 
 [**Visitar DevOpsel →**](https://www.devopsel.com/)
 
-<a href="https://www.cloudsel.cloud/">
-  <img src="images/readme/projects/cloudsel.png" width="100%" alt="Web de Cloudsel: plataforma PaaS para desplegar aplicaciones en la nube" />
-</a>
+<p align="center">
+  <a href="https://www.devopsel.com/">
+    <img src="images/readme/projects/devopsel.png" width="90%" alt="Web de DevOpsel: automatización, inteligencia artificial y desarrollo web para empresas" />
+  </a>
+</p>
 
-### Cloudsel · `EN DESARROLLO`
+---
+
+### 03 · Cloudsel · `EN DESARROLLO`
 
 Plataforma PaaS para desplegar aplicaciones, APIs y agentes de IA desde un solo panel. El prototipo ya se puede probar.
 
@@ -58,11 +66,15 @@ Plataforma PaaS para desplegar aplicaciones, APIs y agentes de IA desde un solo 
 
 [**Ver prototipo →**](https://www.cloudsel.cloud/)
 
-<a href="https://github.com/DevOpsel-Tech/Devsel-Traductor">
-  <img src="images/readme/projects/traductor.png" width="100%" alt="Traductor PDF: lector y traductor de PDF con IA, con un documento cargado en la interfaz de escritorio" />
-</a>
+<p align="center">
+  <a href="https://www.cloudsel.cloud/">
+    <img src="images/readme/projects/cloudsel.png" width="90%" alt="Web de Cloudsel: plataforma PaaS para desplegar aplicaciones en la nube" />
+  </a>
+</p>
 
-### Devsel-Traductor · `DISPONIBLE`
+---
+
+### 04 · Devsel-Traductor · `DISPONIBLE`
 
 Lector y traductor de PDF con IA. App de escritorio con Tauri 2 + Rust y versión Android. Requiere una clave de API propia y un PDF con texto seleccionable; no incluye OCR.
 
@@ -72,7 +84,11 @@ Lector y traductor de PDF con IA. App de escritorio con Tauri 2 + Rust y versió
 
 <sub>Windows sin firma digital · Android con firma de depuración.</sub>
 
-> **Demos self-hosted:** los proyectos alojados en infraestructura propia están disponibles de **08:00 a 20:00 (Europe/Madrid)** por eficiencia energética.
+<p align="center">
+  <a href="https://github.com/DevOpsel-Tech/Devsel-Traductor">
+    <img src="images/readme/projects/traductor.png" width="90%" alt="Traductor PDF: lector y traductor de PDF con IA, con un documento cargado en la interfaz de escritorio" />
+  </a>
+</p>
 
 ## Stack
 
