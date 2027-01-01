@@ -1,196 +1,185 @@
 <div align="center">
-
-<p align="center">
-  <img src="images/WhatsApp%20Image%202026-12-06%20at%2020.31.01.jpeg" width="32%" alt="DevOpsel" />
-  <img src="images/WhatsApp%20Image%202026-12-06%20at%2020.32.54.jpeg" width="32%" alt="Selu" />
-  <img src="images/Cloudsel%20Neon%20Cloud%20Emblem.png" width="32%" alt="Cloudsel" />
-</p>
-
-<img src="images/profile-specialties.svg" width="100%" alt="Software Engineering · IT Infrastructure · DevOps · Cloud · Security" />
-
-
+  <a href="https://devopsel-tech.github.io/DevOpsel-Tech/">
+    <img src="images/readme/hero.svg" width="100%" alt="José Luis — Full Stack × DevOps. Construyo productos web y automatizo la infraestructura que los mantiene en pie. Disponible para trabajar." />
+  </a>
 </div>
 
----
+<p align="center">
+  <a href="https://devopsel-tech.github.io/DevOpsel-Tech/"><img src="https://img.shields.io/badge/PORTAFOLIO-050816?style=for-the-badge&logo=githubpages&logoColor=67E8F9" alt="Portafolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/devopsel-tech"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:jlmn85@outlook.es"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-🎓 **Formación:** Desarrollo de Aplicaciones Web (DAW) y Administración de Sistemas Informáticos en Red (ASIR, en curso).
+## `>_` Hola, soy José Luis
 
-💼 **Actualmente en búsqueda activa de empleo como Full Stack y/o DevOps, con el stack que utilizo en mis proyectos y abierto a adaptarme a otros lenguajes y tecnologías.**
+**Construyo productos web de punta a punta y automatizo la infraestructura que los mantiene en pie.** Del frontend a la nube, pasando por APIs, datos, seguridad y agentes de IA. Me interesa la ciberseguridad aplicada y aprendo construyendo: lo que ves aquí está desplegado, en desarrollo activo o listo para descargar.
 
-### 🛠️ Stack prioritario en desarrollo
+`ENFOQUE` Full Stack · DevOps · Cloud self-hosted · IA aplicada  
+`BUSCANDO` Mi primera oportunidad como **Full Stack** o **DevOps** — Valencia o remoto  
+`FORMACIÓN` DAW · ASIR en curso · AWS Academy · Hacking ético
 
-- **Backend:** Java · Spring Boot · Spring Web · Spring Security · Spring Data JPA · Hibernate · Maven.
-- **Frontend:** React · Next.js · HTML · CSS · Tailwind CSS.
-- **SGBD:** PostgreSQL · PL/pgSQL (pgAdmin 4) · MariaDB · SQL (DBeaver).
-- **API:** REST · OpenAPI · Scalar · Swagger.
-- **Despliegue y herramientas:** Docker · Kubernetes · CI/CD · Git · GitHub.
+## Proyectos destacados
+
+<a href="https://trivia.devopsel.com/">
+  <img src="images/readme/projects/trivia.png" width="100%" alt="Pantalla de inicio de Devsel-Trivia: juego de preguntas en tiempo real" />
+</a>
+
+### Devsel-Trivia · `EN PRODUCCIÓN`
+
+Juego de preguntas individual y multijugador en tiempo real. Entra, crea una sala y reta a quien más sepa.
+
+`React` `TypeScript` `Node.js` `Socket.IO` `PostgreSQL` `Prisma` `Docker`
+
+[**Probar demo →**](https://trivia.devopsel.com/) · [Ver código](https://github.com/DevOpsel-Tech/Devsel-Trivia)
+
+<a href="https://www.devopsel.com/">
+  <img src="images/readme/projects/devopsel.png" width="100%" alt="Web de DevOpsel: automatización, inteligencia artificial y desarrollo web para empresas" />
+</a>
+
+### DevOpsel · `EN PRODUCCIÓN`
+
+Web de servicios tecnológicos: automatización e IA para empresas, desarrollo web y software a medida. Los paneles de cliente y administración están en construcción.
+
+`Next.js` `Java 21` `Spring Boot` `PostgreSQL` `OpenAPI` `Docker`
+
+[**Visitar DevOpsel →**](https://www.devopsel.com/)
+
+<a href="https://www.cloudsel.cloud/">
+  <img src="images/readme/projects/cloudsel.png" width="100%" alt="Web de Cloudsel: plataforma PaaS para desplegar aplicaciones en la nube" />
+</a>
+
+### Cloudsel · `EN DESARROLLO`
+
+Plataforma PaaS para desplegar aplicaciones, APIs y agentes de IA desde un solo panel. El prototipo ya se puede probar.
+
+`Next.js` `Java 25` `Spring Boot` `PostgreSQL` `OpenAPI` `Docker`
+
+[**Ver prototipo →**](https://www.cloudsel.cloud/)
+
+### Devsel-Traductor · `DISPONIBLE`
+
+Lector y traductor de PDF con IA. App de escritorio con Tauri 2 + Rust y versión Android. Requiere una clave de API propia y un PDF con texto seleccionable; no incluye OCR.
+
+`JavaScript` `Tauri 2` `Rust` `SQLite` `PDF.js`
+
+[Windows x64 · Instalador](https://github.com/DevOpsel-Tech/Devsel-Traductor/raw/refs/heads/main/downloads/TraductorPDF-Windows-x64-setup.exe) · [Windows x64 · Portátil](https://github.com/DevOpsel-Tech/Devsel-Traductor/raw/refs/heads/main/downloads/TraductorPDF-Windows-x64-portable.zip) · [Android ARM64 · APK](https://github.com/DevOpsel-Tech/Devsel-Traductor/releases/download/android-actual/TraductorPDF-Android-ARM64-prueba.apk) · [Código](https://github.com/DevOpsel-Tech/Devsel-Traductor)
+
+<sub>Windows sin firma digital · Android con firma de depuración.</sub>
+
+> **Demos self-hosted:** los proyectos alojados en infraestructura propia están disponibles de **08:00 a 20:00 (Europe/Madrid)** por eficiencia energética.
+
+## Stack
+
+`BACKEND`  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+
+`FRONTEND & DATOS`  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+
+`INFRA & DEVOPS`  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 
 <details>
-<summary><strong>📁 Tecnologías utilizadas en las prácticas de DAW</strong></summary>
+<summary><strong>Ver stack completo y herramientas</strong></summary>
 
-- **Frontend:** React y JavaScript.
-- **Backend:** Node.js y TypeScript, con middleware.
-- **Base de datos y ORM:** PostgreSQL y Prisma.
-- **API y documentación:** OpenAPI y Swagger.
-- **Seguridad:** JWT y CORS.
-- **Comunicación en tiempo real:** Socket.IO.
+- **Backend:** Java 21 y 25, Spring Boot, Spring Web, Spring Security, Spring Data JPA, Hibernate, Maven, Node.js, Express, REST, OpenAPI, Scalar, Swagger.
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, HTML, CSS, PDF.js.
+- **Datos:** PostgreSQL, PL/pgSQL, MariaDB, Prisma, SQLite, pgAdmin 4, MySQL Workbench, DBeaver.
+- **Infra & DevOps:** Docker, Docker Compose, Kubernetes/K3s, Nginx, Linux, GitHub Actions, CI/CD, Git, AWS (formación).
+- **Seguridad:** JWT, argon2, Zod, CORS; investigación con FortiGate 60F y FortiSwitch (Fortinet).
+- **Automatización & IA:** Ansible, n8n, UiPath, agentes de IA.
+- **Herramientas:** VS Code, Cursor, Android Studio (en exploración), Kali Linux (en exploración), Proxmox.
+- **Prácticas DAW:** React + JavaScript, Node.js + TypeScript, PostgreSQL + Prisma, OpenAPI/Swagger, JWT/CORS, Socket.IO.
 
 </details>
 
-## 📖 Sobre mí
+## Ecosistema
 
-Me interesa la ciberseguridad aplicada a la protección de sistemas. Actualmente investigo y creo automatizaciones con agentes de IA.
+Un mismo stack, cinco capas:
 
-
-## 🌐 Entornos y Webs en Desarrollo
-
-> **🕒 Horario de disponibilidad (Self-Hosted):**  
-> Las versiones de demostración y los proyectos en desarrollo, alojados en infraestructura propia, están disponibles diariamente de **08:00 a 20:00 (Europe/Madrid)** por motivos de eficiencia energética.
-
----
-
-## 🧭 Mis áreas
-
-👇 **Explora mis áreas: pulsa sobre cada sección para descubrir su contenido.**
-
----
+- **Devsel · Productos Full Stack** — Aplicaciones web, de escritorio y móviles, de la interfaz a la base de datos.
+- **DevOpsel · Servicios e infraestructura** — Automatización, CI/CD, despliegue y administración de sistemas self-hosted.
+- **Cloudsel · Cloud PaaS** — Plataforma para publicar aplicaciones, APIs y agentes de IA desde un panel. En desarrollo.
+- **DevSecOpsel · Seguridad** — Seguridad de software y sistemas, con laboratorio propio Fortinet.
+- **IA · Agentes** — Automatización de atención al cliente en web, WhatsApp y otros canales con UiPath, n8n y agentes propios.
 
 <details>
-<summary><strong>&nbsp;&nbsp;&nbsp;<span>💻 Devsel · Desarrollo Full Stack</span></strong></summary>
+<summary><strong>Ver detalle técnico: SysOps, seguridad, IA y automatización</strong></summary>
 
-Proyectos de aplicaciones web y de escritorio.
+**SysOps & laboratorio self-hosted**
+- Ubuntu Server 22.04 LTS · Windows Server 2022/2025.
+- Dell PowerEdge T140/T340/T440/T640 con iDRAC 9 · servidores propios.
+- Proxmox VE, Backups y Manager · investigando AtlasPVE.
+- QNAP TS-673A · NAS propio.
+- PostgreSQL y MySQL · pgAdmin 4 y MySQL Workbench.
 
-<table>
-<thead><tr><th width="33%">🛠️ Tecnologías</th><th width="33%">📁 Proyecto y descripción</th><th width="33%">📥 Descargar / 🌐 Ver</th></tr></thead>
-<tbody>
-<tr><td>🖥️ <strong>Front:</strong> React, TypeScript, Vite, Tailwind CSS<br>⚙️ <strong>Back:</strong> Node.js, Express, TypeScript, Socket.IO<br>🗄️ <strong>SGBD:</strong> PostgreSQL<br>🔧 <strong>ORM:</strong> Prisma<br>🔐 <strong>Seguridad:</strong> JWT, argon2, Zod<br>🧪 <strong>API y pruebas:</strong> Swagger, Vitest<br>🚀 <strong>Despliegue:</strong> Docker Compose, Nginx, GitHub Actions</td><td><strong>Devsel-Trivia</strong><br>└─ 📝 Juego de preguntas con partidas individuales y multijugador en tiempo real</td><td><a href="https://trivia.devopsel.com">Ver aplicación</a><br><small>🕒 Disponible de 08:00 a 20:00</small></td></tr>
-<tr><td>🖥️ <strong>Front:</strong> JavaScript, Vite, Tailwind CSS, PDF.js<br>⚙️ <strong>Back:</strong> Tauri 2, Rust<br>🗄️ <strong>SGBD:</strong> SQLite<br>🚀 <strong>CI:</strong> GitHub Actions</td><td><strong>Devsel-Traductor</strong><br>└─ 📝 Lector y traductor de PDF con IA. Requiere una clave de API y PDF con texto seleccionable; no incluye OCR.</td><td><a href="https://github.com/DevOpsel-Tech/Devsel-Traductor/raw/refs/heads/main/downloads/TraductorPDF-Windows-x64-setup.exe">Windows&#160;x64:&#160;instalador&#160;(.exe)</a><br><a href="https://github.com/DevOpsel-Tech/Devsel-Traductor/raw/refs/heads/main/downloads/TraductorPDF-Windows-x64-portable.zip">Windows&#160;x64:&#160;portátil&#160;(.zip)</a><br><small>Windows sin firma digital</small><br><a href="https://github.com/DevOpsel-Tech/Devsel-Traductor/releases/download/android-actual/TraductorPDF-Android-ARM64-prueba.apk">Android&#160;ARM64:&#160;instalador&#160;(.apk)</a><br><small>Android con firma de depuración</small></td></tr>
-<tr><td>🖥️ <strong>Front:</strong> Next.js, React, TypeScript, Tailwind CSS<br>⚙️ <strong>Back:</strong> Java 21, Spring Boot, Spring Security, Spring Data JPA, Flyway<br>🗄️ <strong>SGBD:</strong> PostgreSQL<br>🧪 <strong>API:</strong> OpenAPI, Scalar<br>🚀 <strong>Despliegue:</strong> Docker Compose, GitHub Actions</td><td><strong>DevOpsel</strong><br>└─ 📝 Web de servicios tecnológicos, con paneles de administración y de clientes en construcción.</td><td><a href="https://www.devopsel.com">Ver web</a></td></tr>
-<tr><td>🖥️ <strong>Front:</strong> Next.js, React, TypeScript, Tailwind CSS<br>⚙️ <strong>Back:</strong> Java 25, Spring Boot, Spring Data JPA<br>🗄️ <strong>SGBD:</strong> PostgreSQL<br>🧪 <strong>API:</strong> OpenAPI, Scalar</td><td><strong>Cloudsel</strong><br>└─ 📝 Futura plataforma de servicios cloud, en desarrollo.</td><td><a href="https://oncloudsel.com">Ver web</a></td></tr>
-</tbody>
-</table>
+**Seguridad**
+- Curso de Hacking Ético (6 h) — BIG school, 23/10/2026.
+- Investigación con FortiGate 60F y FortiSwitch (Fortinet), equipos propios.
+
+**IA & automatización**
+- Agentes de IA para atención al cliente en web, WhatsApp y otros canales con UiPath, n8n y agentes propios.
+- Automatizaciones con Ansible para K3s, Kubernetes y Docker en repositorios privados. [Solicitar una muestra por correo](mailto:jlmn85@outlook.es).
 
 </details>
 
----
+## Certificaciones
+
+<p align="center">
+  <a href="https://www.credly.com/users/jose-luis-molano-navarro"><img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" height="120" alt="AWS Academy Graduate — Cloud Foundations"></a>&nbsp;&nbsp;
+  <a href="https://www.credly.com/users/jose-luis-molano-navarro"><img src="https://images.credly.com/images/07e7ba52-aea4-431f-ba2d-a4113efd1d5a/blob" height="120" alt="AWS Academy Graduate — Cloud Operations"></a>&nbsp;&nbsp;
+  <a href="https://www.credly.com/users/jose-luis-molano-navarro"><img src="https://images.credly.com/images/6ff76b93-852c-4f9e-a73a-fc10424a1007/blob" height="120" alt="AWS Academy Graduate — Microservices and CI/CD Pipeline Builder"></a>
+</p>
+
+<p align="center">
+  <sub>
+    <strong>AWS Academy</strong> · Cloud Foundations (20 h) · Cloud Operations (40 h) · Microservices &amp; CI/CD Pipeline Builder (12 h)<br>
+    <a href="https://www.credly.com/users/jose-luis-molano-navarro">Ver insignias verificables en Credly →</a>
+  </sub>
+</p>
+
+También: **Hacking Ético** (6 h) — BIG school, 2026.
 
 <details>
-<summary><strong>&nbsp;&nbsp;&nbsp;<span>🔄 DevOpsel · Automatización y despliegue</span></strong></summary>
+<summary><strong>Ver certificados en imagen</strong></summary>
 
-Proyectos de despliegue, sistemas y administración de infraestructura.
+**AWS Academy · Cloud Foundations**
+![Certificado AWS Academy Cloud Foundations](images/Captura%20de%20pantalla%202026-11-16%20175722.png)
 
-Mis proyectos de automatización con Ansible para K3s, Kubernetes y Docker están en repositorios privados. Si te interesa ver ejemplos, puedes [solicitar una muestra por correo](mailto:jlmn85@outlook.es).
+**AWS Academy · Cloud Operations**
+![Certificado AWS Academy Cloud Operations](images/Captura%20de%20pantalla%202026-11-17%20154939.png)
 
-### 🏅 AWS Academy · Insignias y certificados
+**AWS Academy · Microservices and CI/CD Pipeline Builder**
+![Certificado AWS Academy Microservices and CI/CD Pipeline Builder](images/Captura%20de%20pantalla%202026-11-17%20162436.png)
 
-<table>
-  <tr>
-    <td align="center" valign="top">
-      <strong>Microservices and CI/CD Pipeline Builder</strong><br><br>
-      <img src="https://images.credly.com/images/6ff76b93-852c-4f9e-a73a-fc10424a1007/blob" height="110" alt="AWS Academy Graduate - Microservices and CI/CD Pipeline Builder - Training Badge"><br><br>
-      <img src="images/Captura de pantalla 2026-11-17 162436.png" height="110" alt="Certificado AWS Academy Microservices and CI/CD Pipeline Builder">
-    </td>
-  </tr>
-</table>
-
-<p align="center"><a href="https://www.credly.com/users/jose-luis-molano-navarro">🔗 Ver mis insignias verificables en Credly</a></p>
+**Hacking Ético · BIG school**
+![Certificado del curso de Hacking Ético](images/hacking-cert.png)
 
 </details>
 
----
+## ¿Hablamos?
 
-<details>
-<summary><strong>&nbsp;&nbsp;&nbsp;<span>🏗️ SysOps · Sistemas e infraestructura</span></strong></summary>
+Estoy disponible para incorporarme como **Full Stack** o **DevOps** y abierto a colaborar en proyectos interesantes. Si crees que encajo en tu equipo, escríbeme.
 
-Administración de sistemas, servidores, virtualización, mantenimiento y copias de seguridad.
+<p align="center">
+  <a href="mailto:jlmn85@outlook.es"><img src="https://img.shields.io/badge/ESCR%C3%8DBEME-jlmn85%40outlook.es-050816?style=for-the-badge&logo=minutemailer&logoColor=67E8F9" alt="Escríbeme por email"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/devopsel-tech"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;
+  <a href="https://devopsel-tech.github.io/DevOpsel-Tech/"><img src="https://img.shields.io/badge/PORTAFOLIO-050816?style=for-the-badge&logo=githubpages&logoColor=F4D88A" alt="Portafolio"></a>
+</p>
 
-| Área | Sistemas y tecnologías |
-|------|------------------------|
-| 🖥️ **Sistemas operativos** | Ubuntu Server 22.04 LTS, Windows Server 2022/2025 |
-| 🌐 **Servidores y gestión remota** | Dell PowerEdge T140/T340/T440/T640, iDRAC 9 · Servidores propios |
-| 💾 **Virtualización y copias** | Proxmox: VE, Backups y Manager · 🔎 Investigando: AtlasPVE |
-| 🗄️ **Almacenamiento NAS** | QNAP TS-673A · NAS propio |
-| 🗄️ **SGBD** | **Interfaces de gestión** · pgAdmin 4 y MySQL Workbench<br>**SGBD** · PostgreSQL y MySQL |
-
-### 🏅 AWS Academy · Insignias y certificados
-
-<table>
-  <tr>
-    <td align="center" valign="top">
-      <strong>Cloud Foundations</strong><br><br>
-      <img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" height="110" alt="AWS Academy Graduate - Cloud Foundations - Training Badge"><br><br>
-      <img src="images/Captura de pantalla 2026-11-16 175722.png" height="110" alt="Certificado AWS Academy Cloud Foundations">
-    </td>
-    <td align="center" valign="top">
-      <strong>Cloud Operations</strong><br><br>
-      <img src="https://images.credly.com/images/07e7ba52-aea4-431f-ba2d-a4113efd1d5a/blob" height="110" alt="AWS Academy Graduate - Cloud Operations - Training Badge"><br><br>
-      <img src="images/Captura de pantalla 2026-11-17 154939.png" height="110" alt="Certificado AWS Academy Cloud Operations">
-    </td>
-  </tr>
-</table>
-
-<p align="center"><a href="https://www.credly.com/users/jose-luis-molano-navarro">🔗 Ver mis insignias verificables en Credly</a></p>
-
-</details>
-
----
-
-<details>
-<summary><strong>&nbsp;&nbsp;&nbsp;<span>🧰 Herramientas y entorno de trabajo</span></strong></summary>
-
-Herramientas transversales de desarrollo y operación, separadas de la administración de infraestructura.
-
-| Categoría | Herramientas utilizadas | 🔎 En exploración |
-|-----------|-------------------------|-------------------|
-| 🔧 **Editores e IDE** | VS Code, Cursor | Android Studio |
-| 🔀 **Control de versiones** | Git, GitHub | — |
-| 📦 **Contenedores y orquestación** | Docker | k3s y k8s (Kubernetes) |
-| ⚙️ **Automatización y despliegue** | — | Ansible |
-| 🛡️ **Ciberseguridad** | — | Kali Linux |
-
-</details>
-
----
-
-<details>
-<summary><strong>&nbsp;&nbsp;&nbsp;<span>🛡️ DevSecOpsel · Seguridad de software y sistemas</span></strong></summary>
-
-
-### 🔎 En investigación
-
-Actualmente investigo el funcionamiento de un FortiGate 60F y un FortiSwitch de Fortinet. Ambos equipos son propios.
-
-### 🏅 Certificado de hacking
-
-<table>
-  <tr>
-    <td valign="top">
-      <p>
-        <img src="images/hacking-cert.png" height="80" alt="Certificado de hacking">
-      </p>
-    </td>
-  </tr>
-</table>
-
-</details>
-
----
-
-<details>
-<summary><strong>&nbsp;&nbsp;&nbsp;<span>🧠 IA · Agentes y automatización inteligente</span></strong></summary>
-
-Actualmente trabajamos con UiPath, n8n y agentes de IA para crear automatizaciones de atención al cliente en la web, WhatsApp y otros canales.
-
-</details>
-
----
-
-## 📧 Contacto
-
-- **Portafolio web:** [Ver proyectos y stack](https://devopsel-tech.github.io/DevOpsel-Tech/)
-- Email: [jlmn85@outlook.es](mailto:jlmn85@outlook.es)
-- **Visítame en:** [LinkedIn](https://www.linkedin.com/in/devopsel-tech)
-
----
-
-*Desarrollado con ❤️ por José Luis*
+<div align="center">
+  <sub>Hecho con código, café y curiosidad · Valencia, España</sub>
+</div>
