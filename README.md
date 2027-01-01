@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="images/readme/stack.svg" width="100%" alt="Stack: Backend: Java, Spring Boot, Node.js, PHP; Front y datos: React, Next.js, TypeScript, SQL, PostgreSQL; Devops: Docker, Linux, GitHub Actions, Proxmox, n8n">
+  <img src="images/readme/stack.svg" width="100%" alt="Stack: Backend: Java, Spring Boot, Node.js; Front y datos: React, Next.js, TypeScript, SQL, PostgreSQL; Devops: Docker, Linux, GitHub Actions">
 </p>
 
 <p align="center">
