@@ -22,6 +22,10 @@
 </p>
 
 <p align="center">
+  <img src="images/readme/stack.svg" width="100%" alt="Stack: Backend: Java, Spring Boot, Node.js, PHP; Front y datos: React, Next.js, TypeScript, SQL, PostgreSQL; Devops: Docker, Linux, GitHub Actions, Proxmox, n8n">
+</p>
+
+<p align="center">
   <sub>🕗 Mis proyectos self-hosted están disponibles para probar de <strong>08:00 a 20:00</strong> (Europe/Madrid), por eficiencia energética.</sub>
 </p>
 
@@ -65,12 +69,6 @@
     </td>
   </tr>
 </table>
-
-## Stack
-
-**Backend** · Java · Spring Boot · Node.js · PHP  
-**Frontend y datos** · React · Next.js · TypeScript · PostgreSQL · Prisma  
-**Infra y DevOps** · Docker · Linux · Proxmox · n8n
 
 <details>
 <summary><strong>Certificaciones y formación</strong></summary>
