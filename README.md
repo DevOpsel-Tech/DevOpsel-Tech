@@ -34,7 +34,7 @@
       <p>🟢 En producción</p>
       <p>Preguntas individual y multijugador en tiempo real.</p>
       <p><sub>React · Node.js · Socket.IO · PostgreSQL</sub></p>
-      <p><a href="https://trivia.devopsel.com/"><strong>Demo →</strong></a> &nbsp; <a href="https://github.com/DevOpsel-Technology/Devsel-Trivia">Código →</a></p>
+      <p><a href="https://trivia.devopsel.com/"><strong>Demo →</strong></a> &nbsp; <a href="https://github.com/DevOpsel-Tech/Devsel-Trivia">Código →</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.devopsel.com/"><img src="images/readme/projects/devopsel-claro.png" width="100%" alt="Web de DevOpsel"></a>
