@@ -12,11 +12,6 @@
 </p>
 
 <p align="center">
-  Construyo aplicaciones web completas (frontend, APIs y bases de datos) y automatizo<br>
-  con DevOps lo necesario para llevarlas a producción y mantenerlas en marcha.
-</p>
-
-<p align="center">
   💼 <strong>Busco activamente trabajo como Full Stack o DevOps</strong>, en remoto o híbrido en Valencia.<br>
   Quiero unirme a un equipo en el que aportar y seguir aprendiendo.
 </p>
