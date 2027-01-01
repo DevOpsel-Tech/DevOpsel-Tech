@@ -65,15 +65,23 @@
   </tr>
 </table>
 
-<details>
-<summary><strong>Certificaciones y formación</strong></summary>
-<br>
+## Formación y certificaciones
 
-DAW (titulado) · ASIR (en curso)  
-AWS Academy: Cloud Foundations, Cloud Operations, Microservices & CI/CD Pipeline Builder  
-[Ver insignias verificables en Credly →](https://www.credly.com/users/jose-luis-molano-navarro)
+<p align="center">
+  <strong>DAW</strong> (titulado) · <strong>ASIR</strong> (en curso)
+</p>
 
-</details>
+<p align="center">
+  <a href="https://www.credly.com/users/jose-luis-molano-navarro"><img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" height="96" alt="AWS Academy Graduate: Cloud Foundations" title="AWS Academy Graduate: Cloud Foundations"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/users/jose-luis-molano-navarro"><img src="https://images.credly.com/images/07e7ba52-aea4-431f-ba2d-a4113efd1d5a/blob" height="96" alt="AWS Academy Graduate: Cloud Operations" title="AWS Academy Graduate: Cloud Operations"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/users/jose-luis-molano-navarro"><img src="https://images.credly.com/images/6ff76b93-852c-4f9e-a73a-fc10424a1007/blob" height="96" alt="AWS Academy Graduate: Microservices and CI/CD Pipeline Builder" title="AWS Academy Graduate: Microservices and CI/CD Pipeline Builder"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.credly.com/users/jose-luis-molano-navarro">Verificar mis insignias en Credly →</a>
+</p>
 
 ---
 
