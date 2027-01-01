@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://devopsel-tech.github.io/DevOpsel-Tech/">
-    <img src="images/readme/hero-cover.svg" width="100%" alt="José Luis — Full Stack × DevOps. Construyo productos web y automatizo la infraestructura que los mantiene en pie. Disponible para trabajar." />
+    <img src="images/readme/hero-selu.svg" width="100%" alt="José Luis — Full Stack × DevOps. Construyo productos web y automatizo la infraestructura que los mantiene en pie. Disponible para trabajar." />
   </a>
 </div>
 
@@ -10,15 +10,15 @@
   <a href="mailto:jlmn85@outlook.es"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-## `>_` Hola, soy José Luis
+## Desarrollo web e infraestructura, de principio a fin
 
-Desarrollo productos web y apps de punta a punta: del frontend y las APIs al despliegue. Me gusta convertir ideas en cosas que funcionan de verdad, cuidando también los datos, la infraestructura y la automatización.
+Construyo productos web completos y automatizo la infraestructura que los mantiene en marcha: frontend, APIs, datos, nube, seguridad y agentes de IA.
 
-Ahora estoy centrado en **Full Stack + DevOps**: webs y apps (incluidas PWA), Docker, Kubernetes y CI/CD. En paralelo, investigo cómo aplicar agentes de IA a problemas reales. Aprendo construyendo: aquí hay proyectos desplegados, en desarrollo activo y apps listas para descargar.
+Me interesa la ciberseguridad aplicada y aprendo construyendo. Lo que verás aquí está desplegado, en desarrollo activo o listo para descargar.
 
-- **Enfoque:** Full Stack · DevOps · Cloud self-hosted · IA aplicada.
-- **Buscando:** Mi primera oportunidad como **Full Stack** o **DevOps** — Valencia o remoto.
-- **Formación:** DAW · ASIR en curso · AWS Academy · Hacking ético.
+- 🎯 **Enfoque:** Full Stack · DevOps · Cloud self-hosted · IA aplicada
+- 💼 **Busco:** mi primera oportunidad como Full Stack o DevOps (Valencia o remoto)
+- 🎓 **Formación:** DAW (titulado) · ASIR (en curso) · AWS Academy · Ciberseguridad
 
 ## Proyectos destacados
 
@@ -57,6 +57,10 @@ Plataforma PaaS para desplegar aplicaciones, APIs y agentes de IA desde un solo 
 `Next.js` `Java 25` `Spring Boot` `PostgreSQL` `OpenAPI` `Docker`
 
 [**Ver prototipo →**](https://www.cloudsel.cloud/)
+
+<a href="https://github.com/DevOpsel-Tech/Devsel-Traductor">
+  <img src="images/readme/projects/traductor.png" width="100%" alt="Traductor PDF: lector y traductor de PDF con IA, con un documento cargado en la interfaz de escritorio" />
+</a>
 
 ### Devsel-Traductor · `DISPONIBLE`
 
