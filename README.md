@@ -37,7 +37,7 @@
       <p><a href="https://trivia.devopsel.com/"><strong>Demo →</strong></a> &nbsp; <a href="https://github.com/DevOpsel-Tech/Devsel-Trivia">Código →</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.devopsel.com/"><img src="images/readme/projects/devopsel.png" width="100%" alt="Web de DevOpsel"></a>
+      <a href="https://www.devopsel.com/"><img src="images/readme/projects/devopsel-claro.png" width="100%" alt="Web de DevOpsel"></a>
       <h3>DevOpsel</h3>
       <p>🟢 En producción</p>
       <p>Automatización e IA para empresas y software a medida.</p>
