@@ -5,10 +5,10 @@
 </div>
 
 <p align="center">
-  <a href="https://devopsel-tech.github.io/DevOpsel-Tech/"><img src="https://img.shields.io/badge/PORTAFOLIO-E6C37A?style=for-the-badge&logo=githubpages&logoColor=0A1A33" alt="Portafolio"></a>
-  <a href="https://www.linkedin.com/in/devopsel-tech"><img src="https://img.shields.io/badge/LINKEDIN-0A1A33?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:jlmn85@outlook.es"><img src="https://img.shields.io/badge/EMAIL-0A1A33?style=for-the-badge&logo=minutemailer&logoColor=E6C37A" alt="Email"></a>
-  <a href="https://github.com/DevOpsel-Technology"><img src="https://img.shields.io/badge/ORGANIZACI%C3%93N-0A1A33?style=for-the-badge&logo=github&logoColor=E6C37A" alt="Organización"></a>
+  <a href="https://devopsel-tech.github.io/DevOpsel-Tech/"><img src="images/readme/buttons/portafolio.svg" height="44" alt="Portafolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/devopsel-tech"><img src="images/readme/buttons/linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:jlmn85@outlook.es"><img src="images/readme/buttons/email.svg" height="44" alt="Email"></a>&nbsp;
+  <a href="https://github.com/DevOpsel-Technology"><img src="images/readme/buttons/organizacion.svg" height="44" alt="Organización"></a>&nbsp;
 </p>
 
 <p align="center">
