@@ -12,11 +12,13 @@
 
 ## `>_` Hola, soy José Luis
 
-**Construyo productos web de punta a punta y automatizo la infraestructura que los mantiene en pie.** Del frontend a la nube, pasando por APIs, datos, seguridad y agentes de IA. Me interesa la ciberseguridad aplicada y aprendo construyendo: lo que ves aquí está desplegado, en desarrollo activo o listo para descargar.
+Desarrollo productos web y apps de punta a punta: del frontend y las APIs al despliegue. Me gusta convertir ideas en cosas que funcionan de verdad, cuidando también los datos, la infraestructura y la automatización.
 
-`ENFOQUE` Full Stack · DevOps · Cloud self-hosted · IA aplicada  
-`BUSCANDO` Mi primera oportunidad como **Full Stack** o **DevOps** — Valencia o remoto  
-`FORMACIÓN` DAW · ASIR en curso · AWS Academy · Hacking ético
+Ahora estoy centrado en **Full Stack + DevOps**: webs y apps (incluidas PWA), Docker, Kubernetes y CI/CD. En paralelo, investigo cómo aplicar agentes de IA a problemas reales. Aprendo construyendo: aquí hay proyectos desplegados, en desarrollo activo y apps listas para descargar.
+
+- **Enfoque:** Full Stack · DevOps · Cloud self-hosted · IA aplicada.
+- **Buscando:** Mi primera oportunidad como **Full Stack** o **DevOps** — Valencia o remoto.
+- **Formación:** DAW · ASIR en curso · AWS Academy · Hacking ético.
 
 ## Proyectos destacados
 
