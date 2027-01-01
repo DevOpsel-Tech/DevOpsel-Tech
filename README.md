@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="images/readme/stack-v3.svg" width="100%" alt="Stack: Lenguajes: Java, TypeScript, JavaScript, PHP, C#, SQL; Frameworks y entornos: Spring Boot, Node.js, Laravel, .NET, React, Next.js; Bases de datos: PostgreSQL, MariaDB; Devops: Docker, Linux, GitHub Actions, Proxmox; Automatización: n8n, UiPath">
+  <img src="images/readme/stack-v5.svg" width="100%" alt="Full Stack junior. Principal: Java · Spring Boot, TypeScript · Next.js · React, PostgreSQL. DevOps: Docker, Kubernetes, Linux, CI/CD, GitHub Actions. También: PHP · Laravel · C# · .NET · MariaDB · n8n · UiPath">
 </p>
 
 <p align="center">
