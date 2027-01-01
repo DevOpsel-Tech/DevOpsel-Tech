@@ -12,7 +12,7 @@
 
 ## Desarrollo web e infraestructura, de principio a fin
 
-Construyo productos web completos y automatizo la infraestructura que los mantiene en marcha: frontend, APIs, datos, nube, seguridad y agentes de IA.
+Construyo aplicaciones web completas —frontend, APIs y bases de datos— y automatizo con DevOps todo lo necesario para llevarlas a producción y mantenerlas en marcha.
 
 - 🎯 **Enfoque:** Full Stack · DevOps · Cloud self-hosted · IA aplicada
 - 💼 **Busco:** mi primera oportunidad como Full Stack o DevOps (Valencia o remoto)
