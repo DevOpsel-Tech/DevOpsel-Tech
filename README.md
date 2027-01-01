@@ -14,8 +14,6 @@
 
 Construyo productos web completos y automatizo la infraestructura que los mantiene en marcha: frontend, APIs, datos, nube, seguridad y agentes de IA.
 
-Me interesa la ciberseguridad aplicada y aprendo construyendo. Lo que verás aquí está desplegado, en desarrollo activo o listo para descargar.
-
 - 🎯 **Enfoque:** Full Stack · DevOps · Cloud self-hosted · IA aplicada
 - 💼 **Busco:** mi primera oportunidad como Full Stack o DevOps (Valencia o remoto)
 - 🎓 **Formación:** DAW (titulado) · ASIR (en curso) · AWS Academy · Ciberseguridad
