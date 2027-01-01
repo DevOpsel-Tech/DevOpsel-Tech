@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="images/readme/stack-v6.svg" width="100%" alt="Full Stack junior. Principal: Java · Spring Boot, TypeScript · Next.js · React, PostgreSQL. DevOps: Docker, Linux, CI/CD, GitHub Actions, AWS (formación). También: PHP · Laravel · C# · .NET · MariaDB · n8n · UiPath">
+  <img src="images/readme/stack-v7.svg" width="100%" alt="Full Stack junior. Principal: Java · Spring Boot, TypeScript · Next.js · React, SQL · PostgreSQL. DevOps: Docker, Linux, CI/CD, GitHub Actions, AWS (formación). También: PHP · Laravel · C# · .NET · MariaDB · n8n · UiPath">
 </p>
 
 <p align="center">
