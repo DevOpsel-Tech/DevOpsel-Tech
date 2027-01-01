@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://devopsel-tech.github.io/DevOpsel-Tech/">
-    <img src="images/readme/hero-banner.svg" width="100%" alt="José Luis — Full Stack × DevOps. Construyo productos web y automatizo la infraestructura que los mantiene en pie. Disponible para trabajar." />
+    <img src="images/readme/hero-cover.svg" width="100%" alt="José Luis — Full Stack × DevOps. Construyo productos web y automatizo la infraestructura que los mantiene en pie. Disponible para trabajar." />
   </a>
 </div>
 
